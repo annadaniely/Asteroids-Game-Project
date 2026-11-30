@@ -1,0 +1,1 @@
+Projeto simples de um jogo de asteroides. É uma versão com alterações do jogo Asteroids, muito famoso em fliperamas. Utilizei a linguagem python e a biblioteca PyGame para a criação do jogo, além de tutoriais no youtube e documentações para a construção de algumas estruturas lógicas.
